@@ -124,7 +124,7 @@ You can continue debugging and finish delivering the web page to the web browser
 
 
 ## Troubleshooting
-Here is a list of known issues when getting started with Visual Studio Code along with their common resolutions and/or work arounds.
+Here is a list of known issues using Visual Studio Code with DesktopServer along with their common resolutions and/or work arounds. You can also check our [GitHub issues list](https://github.com/serverpress/visual-studio-code-support/issues) to review any new/breaking issues. Please do not use the issues section for general support questions; as it is reserved for bug tracking and/or feature requests. 
 
 _**Exception has occurred. Notice: Constant WP_DEBUG already defined**_  
 This is a known compatibility issue that can occur if the Debug and Trace plugin is activated. To workaround this issue, simply deactivate the plugin using DesktopServer’s first option to “Stop or restart… services”; under the “Enable Developer Plugins” uncheck the “Debug and Trace” item in the listbox.
