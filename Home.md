@@ -1,14 +1,16 @@
+# Using DesktopServer with Visual Studio Code
+
 There’s a new plugin available for DesktopServer users that makes WordPress code editing and development easier than ever. It allows you to use Microsoft’s evolutionary code editor Visual Studio Code. To get started, you’ll want to download it from https://code.visualstudio.com and be sure to follow our Installation instructions below. 
 
-# Background
+## Background
 Microsoft has recently made leaps and bounds into open source code development and that’s been reflected in their latest acquisition of GitHub and their absolutely free and open source code editor known as Visual Studio Code. It has solid features that have been refined from their premium flagship product that debuted over two decades ago. Only now it is free and better than ever.
 
 Visual Studio Code is based on Electron; the same foundation used in the popular GitHub Atom editor. Like the Atom editor, Microsoft’s editor has been quickly adopted by open source developers and features a wide set of plugins and community driven enhancements. We’ve found it more polished and speedy compared to Atom and feel that it’s one of the best cross platform editors that just happens to be free to use. To make things even easier, we’ve developed a plug-in for DesktopServer to automatically configure your WordPress website projects for use inside Microsoft Visual Studio Code.
 
-# How to Install
+## How to Install
 You will need to already have DesktopServer installed and will need to install both the Visual Studio Code Support plug-in and Microsoft Visual Studio Code itself to effectively work on your website projects. 
 
-## Install Visual Studio Code Support Plug-in
+### Install Visual Studio Code Support Plug-in
 Before being able to open your website projects, you will want to download and install the DesktopServer Visual Studio Code Support plugin. This design-time plugin will automatically create the project files for opening your new and existing WordPress websites in Visual Studio Code. You can download the plugin at:
 
 https://github.com/ServerPress/visual-studio-code-support/releases
@@ -21,7 +23,7 @@ Click next to start services. Now any websites you create, copy, or import will 
 [screenshot of localhost page with VS Code button]
 
 
-## Install & Configure Visual Studio Code
+### Install & Configure Visual Studio Code
 To install Microsoft Visual Studio Code, download and install it for your computer platform at:
 
 https://code.visualstudio.com 
@@ -34,12 +36,12 @@ There is one easy additional step to make editing your WordPress files more conv
 
 Lastly, be sure to configure the Visual Studio Code Terminal feature to fully leverage using Visual Studio Code with WordPress. Instructions are in the next section. 
 
-# Using Visual Studio Code with WordPress
+## Using Visual Studio Code with WordPress
 Now that you have Visual Studio Code installed and the DesktopServer Visual Studio Code Support plug-in activated; it’s time to fire up your web browser and visit one of your websites in Visual Studio Code. If you haven’t created a WordPress website yet, just click through DesktopServer’s incredibly easy interface to create an example WordPress website. [link to Getting Started with DesktopServer steps 1 - 10] Next, click the “Sites” button in DesktopServer or open your favorite web browser and visit the http://localhost page. If everything is installed correctly you should now see the “VS Code” button next to your listed websites. 
 
 [screenshot of localhost page]
 
-## Launching Visual Studio Code
+### Launching Visual Studio Code
 You can open up your WordPress project by simply clicking the “VS Code” button next to your listed website. Click the purple button and Visual Studio Code will automatically open up and pop you right into your website’s project folder. The editor should list all of your files that make up your WordPress project on the left hand side. Double click any PHP code file to have it open up inside Visual Studio Code’s text editing area. 
 
 [screenshot of Visual Studio Code showing the example.dev.cc project]
@@ -53,7 +55,7 @@ Formatting and coloring to enhance readability of comments and code
 
 If Visual Studio Code fails to start when you click the purple button; you will want to check out our Troubleshooting section at the end of this document.
 
-## Using Terminal Features
+### Using Terminal Features
 Visual Studio Code gives you integrated access to the DesktopServer Command Line Interface (DS-CLI) without having to leave the application or manually configure additional settings. You have full access to powerful command line tools such as WP-CLI, Composer for managing PHP packages, the NodeJS interpreter and a whole host of cross platform compatible scripting. To use the Terminal for the first time, simply click the pulldown menu for Terminal -> New Terminal followed by clicking the “Allow” button on the “workspace modification” dialog.
 
 [screenshot of the Notifications window with allow button]
@@ -71,7 +73,7 @@ There are lots of resources for working with the git command line tool; here are
 * [A git Primer by Daniel Miessler](https://danielmiessler.com/study/git/)
 
 
-## Debugging PHP Code
+### Debugging PHP Code
 Debugging with Visual Studio Code and DesktopServer is incredibly straight forward. If you are new to the debugger, we can walk you through the basics of this incredibly handy programming tool. Normally the web server will “read” PHP files line by line and execute each instruction written by the author; the position (which line number) that is being read is referred to as the “instruction pointer”. The instruction pointer is not unlike a needle on a record, playing back musical notes one-by-one. With the debugger, we can “pause” playback and examine which notes have been played and their values.
 
 Let us begin by opening up your WordPress project for a given website by clicking the “VS Code” button on your http://localhost page. With your files listed on the left-hand side, select a given file such as the file “wp-blog-header.php” from the site root folder.
@@ -121,7 +123,7 @@ The wp function is the heart of the WordPress engine and is responsible for retr
 You can continue debugging and finish delivering the web page to the web browser by using the Continue (pressing F5, the Continue button, or using the pull down menu for Debug -> Continue). Without any other breakpoints set, the web page should delivered to the web browser and you should see the homepage complete. Congratulations! You’ve just successfully used the debugger in Visual Studio Code. You can stop debug mode altogether by clicking the stop button. 
 
 
-# Troubleshooting
+## Troubleshooting
 Here is a list of known issues when getting started with Visual Studio Code along with their common resolutions and/or work arounds.
 
 _**Exception has occurred. Notice: Constant WP_DEBUG already defined**_  
