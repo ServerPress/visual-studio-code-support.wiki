@@ -82,18 +82,18 @@ Let us begin by opening up your WordPress project for a given website by clickin
 
 Within any PHP file you can place a breakpoint on a given line number. In our example above, we place a breakpoint on line 16 of the file wp-blog-header.php. Place the breakpoint by clicking the empty area just left of the line number. A red dot will appear that represents a “stop sign”. This is where the instruction pointer, the execution of the PHP script, will halt and allow us to examine WordPress’ internal variable values and see program flow. Next, switch the editor to debug mode by clicking the “debug” icon on the far left hand side. This will replace the file view windows with four different windows with the following titles:
 
-Variables - see all of your project’s global variables and their values
-Watch - a list of explicitly defined variables that we can add or remove to see their values
-Call Stack - a “breadcrumb” list of all the files and functions that have been executed
-Breakpoints - a list of breakpoints that have been set
+* Variables - see all of your project’s global variables and their values
+* Watch - a list of explicitly defined variables that we can add or remove to see their values
+* Call Stack - a “breadcrumb” list of all the files and functions that have been executed
+* Breakpoints - a list of breakpoints that have been set
 
 [screenshot of debug mode with breakpoint hit and play button callout]
 
 The contents of these windows will be empty until you start debugging. Start debugging by clicking the green “play” button at the top left by the “DEBUG” label. You may also initiate debugging by one of the following other methods:
 
-Selecting the pull down menu for Debug -> Start Debugging
-Clicking the green debug arrow button
-Pressing F5 on the keyboard
+* Selecting the pull down menu for Debug -> Start Debugging
+* Clicking the green debug arrow button
+* Pressing F5 on the keyboard
 
 When debugging starts, your web browser will launch and attempt to take you to your WordPress website’s home page. However, execution will stop because we have set a breakpoint on line 16 inside the file wp-blog-header.php. This will result in your web browser “hanging” on a blank white page awaiting for the web server to deliver the page. Switching back to Visual Studio Code will reveal that execution has stopped on line 16 with a solid yellow bar highlighting the line number. 
 
@@ -103,12 +103,12 @@ In addition, the left sidebar windows will populate; namely “Variables” list
 
 With line 16 highlighted, you should see a small floating window with following buttons:
 
-Continue - to continue “reading” past the breakpoint and execute subsequent lines of code, stopping on any additional breakpoints (if present).
-Step Over - to continue to the next line of code, processing any additional files or functions but not “stepping through them” line-by-line.
-Step Into - to continue like step over but automatically open and/or reveal additional lines of code and functions line-by-line. 
-Step Out - to continue back up the list of files and/or functions in the “breadcrumb” like list of the Call Stack window.
-Restart - stop execution and restart the debugger.
-Stop - stop execution and stop debugging mode, clearing all debug windows.
+* Continue - to continue “reading” past the breakpoint and execute subsequent lines of code, stopping on any additional breakpoints (if present).
+* Step Over - to continue to the next line of code, processing any additional files or functions but not “stepping through them” line-by-line.
+* Step Into - to continue like step over but automatically open and/or reveal additional lines of code and functions line-by-line. 
+* Step Out - to continue back up the list of files and/or functions in the “breadcrumb” like list of the Call Stack window.
+* Restart - stop execution and restart the debugger.
+* Stop - stop execution and stop debugging mode, clearing all debug windows.
 
 [screen shot of the floating debug window with buttons, tooltip on Step Over]
 
