@@ -76,7 +76,7 @@ Debugging with Visual Studio Code and DesktopServer is incredibly straight forwa
 
 Let us begin by opening up your WordPress project for a given website by clicking the “VS Code” button on your http://localhost page. With your files listed on the left-hand side, select a given file such as the file “wp-blog-header.php” from the site root folder.
 
-[screenshot of wp-blog-header.php with breakpoint on line 16]
+![DesktopServer plug-in screen](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/breakpoint.jpg)
 
 Within any PHP file you can place a breakpoint on a given line number. In our example above, we place a breakpoint on line 16 of the file wp-blog-header.php. Place the breakpoint by clicking the empty area just left of the line number. A red dot will appear that represents a “stop sign”. This is where the instruction pointer, the execution of the PHP script, will halt and allow us to examine WordPress’ internal variable values and see program flow. Next, switch the editor to debug mode by clicking the “debug” icon on the far left hand side. This will replace the file view windows with four different windows with the following titles:
 
