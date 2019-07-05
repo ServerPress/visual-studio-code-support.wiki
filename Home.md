@@ -85,7 +85,7 @@ Within any PHP file you can place a breakpoint on a given line number. In our ex
 * Call Stack - a “breadcrumb” list of all the files and functions that have been executed
 * Breakpoints - a list of breakpoints that have been set
 
-[screenshot of debug mode with breakpoint hit and play button callout]
+![Allow notice](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/break-hit.jpg)
 
 The contents of these windows will be empty until you start debugging. Start debugging by clicking the green “play” button at the top left by the “DEBUG” label. You may also initiate debugging by one of the following other methods:
 
