@@ -39,7 +39,7 @@ Lastly, be sure to configure the Visual Studio Code Terminal feature to fully le
 ## Using Visual Studio Code with WordPress
 Now that you have Visual Studio Code installed and the DesktopServer Visual Studio Code Support plug-in activated; it’s time to fire up your web browser and visit one of your websites in Visual Studio Code. If you haven’t created a WordPress website yet, just click through DesktopServer’s incredibly easy interface to create an example WordPress website. [link to Getting Started with DesktopServer steps 1 - 10] Next, click the “Sites” button in DesktopServer or open your favorite web browser and visit the http://localhost page. If everything is installed correctly you should now see the “VS Code” button next to your listed websites. 
 
-[screenshot of localhost page]
+![localhost web page](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/localhost.jpg)
 
 ### Launching Visual Studio Code
 You can open up your WordPress project by simply clicking the “VS Code” button next to your listed website. Click the purple button and Visual Studio Code will automatically open up and pop you right into your website’s project folder. The editor should list all of your files that make up your WordPress project on the left hand side. Double click any PHP code file to have it open up inside Visual Studio Code’s text editing area. 
