@@ -64,7 +64,7 @@ You will need to close and re-open the terminal window for changes to take effec
 
 The git command line is also included as apart of the pre-configured bash command line on Windows. On Macintosh, you will simply need to type “git” and press enter to automatically install the git command line interface. A prompt will guide you with the option to install the larger, Apple x-code development system. Xcode is not needed to develop effectively with WordPress and Macintosh users may simply “Install” to just obtain the git functionality.
 
-[ insert screenshot of Apple installer ]
+![Macintosh git installer](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/mac.jpg)
 
 There are lots of resources for working with the git command line tool; here are two that cover basics:
 * [A Quick Primer to Version Control Using Git](https://towardsdatascience.com/a-quick-primer-to-version-control-using-git-3fbdbb123262)
