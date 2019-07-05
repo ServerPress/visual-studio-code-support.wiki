@@ -52,7 +52,7 @@ The editor includes dozens of advanced features that make editing your code easy
 ![Visual Studio Code features](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/features.jpg)
 
 
-If Visual Studio Code fails to start when you click the purple button; you will want to check out our Troubleshooting section at the end of this document.
+If Visual Studio Code fails to start when you click the purple button; you will want to check out our [Troubleshooting section](https://github.com/ServerPress/visual-studio-code-support/wiki#troubleshooting) at the end of this document.
 
 ### Using Terminal Features
 Visual Studio Code gives you integrated access to the DesktopServer Command Line Interface (DS-CLI) without having to leave the application or manually configure additional settings. You have full access to powerful command line tools such as WP-CLI, Composer for managing PHP packages, the NodeJS interpreter and a whole host of cross platform compatible scripting. To use the Terminal for the first time, simply click the pulldown menu for Terminal -> New Terminal followed by clicking the “Allow” button on the “workspace modification” dialog.
