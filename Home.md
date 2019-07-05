@@ -20,7 +20,6 @@ Unzip the file and move the “Visual Studio Code Support” folder to your “d
 ![DesktopServer plug-in screen](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/ds-plug-in.jpg)
 
 Click next to start services. Now any websites you create, copy, or import will have automatically have Visual Studio Code project files created for them. Likewise, any existing sites that you have created prior can have their own preconfigured Visual Studio Code created when clicking the “VS Code” button on your localhost page. 
-[screenshot of localhost page with VS Code button]
 
 
 ### Install & Configure Visual Studio Code
