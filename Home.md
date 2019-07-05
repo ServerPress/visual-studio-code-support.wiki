@@ -61,7 +61,7 @@ Visual Studio Code gives you integrated access to the DesktopServer Command Line
 
 You will need to close and re-open the terminal window for changes to take effect; this is only important the first time you use the Terminal window in a given project. To close the window, use the “X” in the window’s upper right corner or simply type “exit” in the terminal window. Re-opening the terminal window will present to you a proper bash command line shell with the current working directory that is associated with your project. From here you can execute commands such as “wp” to view the WP-CLI help prompt. 
 
-[screenshot of WP-CLI help prompt]
+![DesktopServer plug-in screen](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/wp-cli.jpg)
 
 The git command line is also included as apart of the pre-configured bash command line on Windows. On Macintosh, you will simply need to type “git” and press enter to automatically install the git command line interface. A prompt will guide you with the option to install the larger, Apple x-code development system. Xcode is not needed to develop effectively with WordPress and Macintosh users may simply “Install” to just obtain the git functionality.
 
