@@ -58,7 +58,7 @@ If Visual Studio Code fails to start when you click the purple button; you will 
 ### Using Terminal Features
 Visual Studio Code gives you integrated access to the DesktopServer Command Line Interface (DS-CLI) without having to leave the application or manually configure additional settings. You have full access to powerful command line tools such as WP-CLI, Composer for managing PHP packages, the NodeJS interpreter and a whole host of cross platform compatible scripting. To use the Terminal for the first time, simply click the pulldown menu for Terminal -> New Terminal followed by clicking the “Allow” button on the “workspace modification” dialog.
 
-[screenshot of the Notifications window with allow button]
+![Allow notice](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/allow.jpg)
 
 You will need to close and re-open the terminal window for changes to take effect; this is only important the first time you use the Terminal window in a given project. To close the window, use the “X” in the window’s upper right corner or simply type “exit” in the terminal window. Re-opening the terminal window will present to you a proper bash command line shell with the current working directory that is associated with your project. From here you can execute commands such as “wp” to view the WP-CLI help prompt. 
 
