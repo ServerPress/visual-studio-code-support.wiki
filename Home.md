@@ -144,7 +144,8 @@ _**Exception has occurred. Notice: Constant WP_DEBUG already defined**_
 This is a known compatibility issue that can occur if the Debug and Trace plugin is activated. To workaround this issue, simply deactivate the plugin using DesktopServer’s first option to “Stop or restart… services”; under the “Enable Developer Plugins” uncheck the “Debug and Trace” item in the listbox.
 
 _**wp: The term ‘wp’ is not recognized**_  
-_**bash: wp: command not found ## Powershell appears instead of bash **_  
+_**bash: wp: command not found **_  
+_**Powershell appears instead of bash **_  
 This issue can occur if you do not click the “Allow” button in the notification dialog followed by restarting the terminal instance. This is described in the Using Terminal Features section above. Use the notifications icon in the lower right hand corner of Visual Studio Code to review any notifications and scroll to the bottom to locate the “Allow” button.
 
 _**Clicking the “VS Code” button opens a blank page**_  
