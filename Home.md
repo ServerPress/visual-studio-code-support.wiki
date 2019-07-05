@@ -99,7 +99,7 @@ When debugging starts, your web browser will launch and attempt to take you to y
 
 In addition, the left sidebar windows will populate; namely “Variables” listing all the global variables that are being used. You may examine the contents by clicking the tree-control like structure to reveal variable values. Scrolling to $wp_query -> posts will reveal the value of “null” in the Variable window. 
 
-![Debug buttons](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/debug-btns.jpg)
+[screenshot of breakpoint hit, VCR-like controls, and null value]
 
 With line 16 highlighted, you should see a small floating window with following buttons:
 
@@ -110,7 +110,7 @@ With line 16 highlighted, you should see a small floating window with following 
 * Restart - stop execution and restart the debugger.
 * Stop - stop execution and stop debugging mode, clearing all debug windows.
 
-[screen shot of the floating debug window with buttons, tooltip on Step Over]
+![Debug buttons](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/debug-btns.jpg)
 
 Use the “Step Over” button or press F10 on your keyboard to step over line 16 which reads:
 
