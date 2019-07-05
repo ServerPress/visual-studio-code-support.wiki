@@ -44,7 +44,7 @@ Now that you have Visual Studio Code installed and the DesktopServer Visual Stud
 ### Launching Visual Studio Code
 You can open up your WordPress project by simply clicking the “VS Code” button next to your listed website. Click the purple button and Visual Studio Code will automatically open up and pop you right into your website’s project folder. The editor should list all of your files that make up your WordPress project on the left hand side. Double click any PHP code file to have it open up inside Visual Studio Code’s text editing area. 
 
-[screenshot of Visual Studio Code showing the example.dev.cc project]
+![Example project in Visual Studio Code](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/vscode.jpg)
 
 The editor includes dozens of advanced features that make editing your code easy:
 Intellisense provides PHP syntax checking to reduce typos and accelerate code writing
