@@ -17,7 +17,7 @@ https://github.com/ServerPress/visual-studio-code-support/releases
 
 Unzip the file and move the “Visual Studio Code Support” folder to your “ds-plugins” folder; located at c:\xampplite\ds-plugins on Windows or /Applications/XAMPP/ds-plugins on Mac. Then fire up DesktopServer and use the first option to “Stop or restart... services”, followed by ensuring the checkbox for “Visual Studio Code Support” is checked. 
 
-[screenshot of DesktopServer plugin screen]
+![DesktopServer plug-in screen](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/ds-plug-in.jpg)
 
 Click next to start services. Now any websites you create, copy, or import will have automatically have Visual Studio Code project files created for them. Likewise, any existing sites that you have created prior can have their own preconfigured Visual Studio Code created when clicking the “VS Code” button on your localhost page. 
 [screenshot of localhost page with VS Code button]
@@ -32,7 +32,7 @@ Installation is easy; simply run the installer on Windows or drag the downloaded
 
 There is one easy additional step to make editing your WordPress files more convenient in Visual Studio Code; simply install the “PHP Extension Pack”. You can install extensions by selecting the Extensions pull down menu; located under the Code -> Preferences -> Extensions menu on Macintosh and at File -> Preferences -> Extensions on Windows. Type “PHP Extensions Pack” in the search text field and locate the extension author by Felix Becker. Click the install button and you're done.
 
-[screenshot of Extensions market place]
+![Extension Marketplace](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/vsc-ext.jpg)
 
 Lastly, be sure to configure the Visual Studio Code Terminal feature to fully leverage using Visual Studio Code with WordPress. Instructions are in the next section. 
 
