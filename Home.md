@@ -46,12 +46,11 @@ You can open up your WordPress project by simply clicking the “VS Code” butt
 
 ![Example project in Visual Studio Code](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/vscode.jpg)
 
-The editor includes dozens of advanced features that make editing your code easy:
-Intellisense provides PHP syntax checking to reduce typos and accelerate code writing
-Code folding to help simplify blocks of code and ease navigating large files
-Formatting and coloring to enhance readability of comments and code
+The editor includes dozens of advanced features that make editing your code easy.
+"Intellisense" provides auto-completion suggestions and PHP syntax checking to reduce typos and accelerate code writing. "Code folding" helps simplify blocks of code and ease navigating large files (note lines 3-7 are temporarily hidden in the screenshot below). Formatting and keyword coloring enhances readability of comments and code.
 
-[screenshot of open file, code folding, and intellisense popup]
+![Visual Studio Code features](https://raw.githubusercontent.com/ServerPress/visual-studio-code-support/master/imgs/features.jpg)
+
 
 If Visual Studio Code fails to start when you click the purple button; you will want to check out our Troubleshooting section at the end of this document.
 
