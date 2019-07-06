@@ -120,6 +120,7 @@ The wp function is the heart of the WordPress engine and is responsible for retr
 
 You can continue debugging and finish delivering the web page to the web browser by using the Continue (pressing F5, the Continue button, or using the pull down menu for Debug -> Continue). Without any other breakpoints set, the web page should delivered to the web browser and you should see the homepage complete. Congratulations! You’ve just successfully used the debugger in Visual Studio Code. You can stop debug mode altogether by clicking the stop button. 
 
+Now you have a functional development editor that is above and beyond any plain text editor. You've also gotten a taste of several powerful features with many more to help you with your WordPress development and design needs. Enjoy!
 
 ## Troubleshooting
 Here is a list of known issues using Visual Studio Code with DesktopServer along with their common resolutions and/or work arounds. You can also check our [GitHub issues list](https://github.com/serverpress/visual-studio-code-support/issues) to review any new/breaking issues. Please do not use the issues section for general support questions; as it is intended for bug submission/tracking and/or feature requests. General questions should be referred to support at [ServerPress.com](https://serverpress.com/contact/).
